@@ -113,10 +113,10 @@ $.ajax(settings).done(function (response) {
 </html>
 ```
 
-In this example, the `ajax` method from jQuery is used because it allows us to load a remote resource asynchronously.
+In this example, the `ajax` method from jQuery is used because it let us load a remote resource asynchronously.
 
-In the request, you submit the authorization through a query string URL. The endpoint limits the days returned to 1 in order to increase the download speed.
+In the request, you submit the authorization through a query string URL. The endpoint limits the days returned to 1 to increase the download speed.
 
-For demonstration purposes, the response is assigned to the `response` argument of the `done` method, and then written out to the `surfheight` tag on the page.
+For demonstration purposes, the response is assigned to the `response` argument of the `done` method and then written out to the `surfheight` tag on the page.
 
 We're just getting the surf height, but there's a lot of other data you could choose to display.
